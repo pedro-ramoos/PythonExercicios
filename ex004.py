@@ -1,0 +1,5 @@
+a = input('Digite algo: ')
+print ('Só tem espaços? ', a.isspace())
+print('É um número? ', a.isnumeric())
+print('É alfabeto? ', a.isalpha())
+print("Tem letra maiuscula? ", a.isupper())
